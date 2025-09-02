@@ -1,0 +1,55 @@
+olansgee-ecommerce/
+├── admin/
+│   ├── dashboard.php
+│   ├── cashiers.php
+│   ├── users.php
+│   ├── products.php
+│   ├── services.php
+│   ├── transactions.php
+│   └── service_requests.php
+├── cashier/
+│   ├── dashboard.php
+│   ├── pos.php
+│   ├── transactions.php
+│   └── receipt.php
+├── user/
+│   ├── dashboard.php
+│   ├── profile.php
+│   ├── orders.php
+│   ├── service_requests.php
+│   └── become_provider.php
+├── includes/
+│   ├── config.php
+│   ├── database.php
+│   ├── functions.php
+│   ├── auth.php
+│   ├── session.php
+│   └── thermal_printer.php
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   └── dashboard.css
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── image-preview.js
+│   │   └── thermal-print.js
+│   └── images/
+│       ├── products/
+│       ├── services/
+│       └── users/
+├── uploads/
+│   ├── products/
+│   ├── services/
+│   └── profile/
+├── index.php
+├── login.php
+├── register.php
+├── logout.php
+├── products.php
+├── services.php
+├── activate.php
+├── forgot_password.php
+└── .htaccess
+
+
+$2y$10$3r2Cwo6MDnVwrvczHB7sxurWp0a.ywbKuJnCAQcn6JNJdmgCNICSS
